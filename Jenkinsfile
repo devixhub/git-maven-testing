@@ -1,10 +1,12 @@
 pipeline {
 
-    agent any
+    agent (
+        lebel 'linux_slave'
+    )
 
     tools {
-        jdk "JAVA_HOME_MASTER"
-        maven "M2_HOME_MASTER"
+        jdk "JAVA_HOME_LINUX"
+        maven "M2_HOME_LINUX"
     }
 
     stages {
