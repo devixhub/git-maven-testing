@@ -1,7 +1,7 @@
 pipeline {
 
     agent (
-        lebel 'linux_slave'
+        label 'linux_slave'
     )
 
     tools {
