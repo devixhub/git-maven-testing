@@ -5,8 +5,8 @@ pipeline {
     }
 
     tools {
-        jdk "JAVA_HOME_LINUX"
-        maven "M2_HOME_LINUX"
+        jdk "JAVA_HOME"
+        maven "MVN_HOME"
     }
 
     stages {
