@@ -1,8 +1,6 @@
 pipeline {
 
-    agent {
-        label 'linux_slave'
-    }
+    agent any
 
     tools {
         jdk "JAVA_HOME"
@@ -36,6 +34,10 @@ pipeline {
             steps {
                 sh 'mvn package'
                 echo 'Package completed'
+            }
+        }
+    }
+}
             }
         }
 
